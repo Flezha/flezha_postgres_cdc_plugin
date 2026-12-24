@@ -44,7 +44,7 @@ defmodule FlezhaPostgresCdc.MixProject do
   defp deps do
     [
       {:flezha, path: "../.."},
-      {:postgrex, "0.22.4"}
+      {:postgrex, "0.23.1"}
     ]
   end
 end
