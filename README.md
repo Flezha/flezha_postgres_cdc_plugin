@@ -8,7 +8,7 @@ channel, in commit order, after a first copy of the published tables taken in th
 snapshot. It confirms the read position as the relay's input durability says.
 
 [Flezha](https://github.com/flezha/flezha) runs many lightweight, composable workers called relays
-in one distributed and durable runtime.
+in a distributed and durable runtime.
 
 The contract (database setup, options, the event, the copy, acknowledgement, the slot and its
 lag, health, telemetry) is the core's page `docs/public/plugins/postgres_cdc.md`; this README covers
